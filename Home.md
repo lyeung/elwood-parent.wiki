@@ -23,7 +23,7 @@ A release name will be assigned to each release and will have:
 * matching periodic element names and symbols mean they come from the same bundle (e.g. aluminium and al)
 
 ## Planned Releases
-1.1.0 Release (aluminium+al)
+[1.1.0 Release](xxx) (aluminium+al)
 
 ## Official Releases
 2016-06-26 1.1.0 Release
