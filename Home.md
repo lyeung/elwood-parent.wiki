@@ -22,13 +22,15 @@ Elwood HLD
 
 Elwood build process HLD
 
-## Requirements
+
+## Getting Started elwood-parent
+
+### Requirements
 * JDK 8
 * Git
 * Maven 3.3.3+
 * Redis3
 
-## Getting Started elwood-parent
 * Clone the repository 
 * git clone https://github.com/lyeung/elwood-parent.git
 * Run Redis3
