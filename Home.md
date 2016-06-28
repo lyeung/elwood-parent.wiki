@@ -26,7 +26,7 @@ A release name will be assigned to each release and will have:
 [1.1.0 Release](Planned-Releases) (aluminium+al)
 
 ## Official Releases
-2016-06-26 1.1.0 Release
+2016-06-26 [1.1.0 (aluminium+al)](Official-Releases) Release
 
 ## Concept Designs
 High-Level Concept Designs
