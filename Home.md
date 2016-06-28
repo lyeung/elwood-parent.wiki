@@ -3,7 +3,7 @@ This page serves as the official wiki for this project.
 
 Elwood is an experimental build server that consists of:
 * elwood-parent (back-end build server)
-* elwood-ui (lightweight front-end application)
+* [elwood-ui](https://github.com/lyeung/elwood-ui/) (lightweight front-end application)
 
 For high-level designs [click here](High-Level-Designs).
 
@@ -33,6 +33,7 @@ Current implementation only supports:
 * redis-server
 * Run Maven on project root directory
 * mvn clean install
+* Run elwood-ui (see [here](https://github.com/lyeung/elwood-ui/wiki) on how to start the UI)
 
 ## Releases
 All releases are usually made up of at least 3 main features. The features are planned, uncommitted and may be replaced depending on the feasibility of these feature concepts. Ideally, they should have story points of 3 or below to maintain an incremental development and to keep the momentum going.
