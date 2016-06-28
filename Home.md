@@ -14,10 +14,10 @@ Maven projects + JUnit
 All data are persisted into Redis.
 
 ## ELWOOD-UI
-ELWOOD-UI is a front-end application written in AngularJS. It performs REST calls to ELWOOD-PARENT to kickstart a build job and monitors the build process.
+[ELWOOD-UI](https://github.com/lyeung/elwood-ui/) is a front-end application written in AngularJS. It performs REST calls to ELWOOD-PARENT to kickstart a build job and monitors the build process.
 
 
-High Level Design
+## High Level Design
 Elwood HLD
 
 Elwood build process HLD
