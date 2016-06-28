@@ -31,6 +31,7 @@ Elwood build process HLD
 * Maven 3.3.3+
 * Redis3
 
+### Building this project
 * Clone the repository 
 * git clone https://github.com/lyeung/elwood-parent.git
 * Run Redis3
