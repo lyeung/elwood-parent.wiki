@@ -36,7 +36,7 @@ Current implementation only supports:
 
 ### Running this project
 * Deploy elwood-parent to a web container
-* Run elwood-ui (see [here](https://github.com/lyeung/elwood-ui/wiki) on how to start the UI)
+* Run elwood-ui (see [here](https://github.com/lyeung/elwood-ui/wiki#running-this-project) on how to start the UI)
 
 ## Releases
 All releases are usually made up of at least 3 main features. The features are planned, uncommitted and may be replaced depending on the feasibility of these feature concepts. Ideally, they should have story points of 3 or below to maintain an incremental development and to keep the momentum going.
