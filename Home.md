@@ -33,6 +33,9 @@ Current implementation only supports:
 * redis-server
 * Run Maven on project root directory
 * mvn clean install
+
+### Running this project
+* Deploy elwood-parent to a web container
 * Run elwood-ui (see [here](https://github.com/lyeung/elwood-ui/wiki) on how to start the UI)
 
 ## Releases
