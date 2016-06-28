@@ -5,7 +5,7 @@ Elwood is an experimental build server that consists of:
 * elwood-parent (back-end build server)
 * [elwood-ui](https://github.com/lyeung/elwood-ui/) (lightweight front-end application)
 
-For high-level designs [click here](High-Level-Designs).
+For high-level designs [click here](high-level-designs).
 
 ## ELWOOD-PARENT
 [ELWOOD-PARENT](https://github.com/lyeung/elwood-parent/) is a back-end REST service that builds a project by cloning a repository, start the build process and captures the build result.
@@ -47,10 +47,10 @@ A release name will be assigned to each release and will have:
 * matching periodic element names and symbols mean they come from the same bundle (e.g. aluminium and al)
 
 ## Planned Releases
-[1.1.0 Release](Planned-Releases) (aluminium+al)
+[1.1.0 Release](planned-releases) (aluminium+al)
 
 ## Official Releases
-2016-06-26 Release [1.1.0 (aluminium+al)](Official-Releases)
+2016-06-26 Release [1.1.0 (aluminium+al)](official-releases)
 
 ## Concept Designs
-[High-Level Concept Designs](High-Level-Concept-Designs)
+[High-Level Concept Designs](high-level-concept-designs)
