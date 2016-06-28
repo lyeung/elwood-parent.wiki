@@ -1,4 +1,5 @@
 # Overview
+This page serves as the official wiki for this project.
 
 ## Requirements
 * JDK 8
@@ -29,4 +30,5 @@ A release name will be assigned to each release and will have:
 2016-06-26 Release [1.1.0 (aluminium+al)](Official-Releases)
 
 ## Concept Designs
+Current Designs
 High-Level Concept Designs
