@@ -8,7 +8,7 @@
 
 ## Getting Started elwood-parent
 * Clone the repository 
-* git clone https://lyeung@bitbucket.org/lyeung/elwood-parent.git
+* git clone https://github.com/lyeung/elwood-parent.git
 * Run Redis3
 * redis-server
 * Run Maven on project root directory
