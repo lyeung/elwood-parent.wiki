@@ -6,12 +6,12 @@ Elwood is an experimental build server that consists of:
 * elwood-ui (lightweight front-end application)
 
 ## ELWOOD-PARENT
-ELWOOD-PARENT is a back-end REST service that builds a project by cloning a repository, start the build process and captures the build result.
+[ELWOOD-PARENT](https://github.com/lyeung/elwood-parent/) is a back-end REST service that builds a project by cloning a repository, start the build process and captures the build result.
 
 Current implementation only supports:
-Git
-Maven projects + JUnit
-All data are persisted into Redis.
+* Git
+* Maven projects + JUnit
+* All data are persisted into Redis.
 
 ## ELWOOD-UI
 [ELWOOD-UI](https://github.com/lyeung/elwood-ui/) is a front-end application written in AngularJS. It performs REST calls to ELWOOD-PARENT to kickstart a build job and monitors the build process.
